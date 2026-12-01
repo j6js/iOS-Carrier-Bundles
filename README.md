@@ -5,13 +5,13 @@ This repo contains the Carrier Bundles currently bundled with iOS version 27.3 f
 ## Last Extraction Metadata
 
 #### Last Extraction Time
-`2026-11-30 04:58:02 UTC`
+`2026-12-01 12:50:52 UTC`
 
 #### iOS Build Info
 
 | iOS Version | iOS Build | iOS Build Timestamp |
 | :-------- | :------- | :------------------ |
-| 27.3 | 24C5049f | 10 Nov 2026 08:28:51 UTC |
+| 27.3 | 24C5058a | 18 Nov 2026 02:27:56 UTC |
 
 #### iOS Device Info
 
