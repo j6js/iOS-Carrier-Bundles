@@ -142,10 +142,12 @@
 		</array>
 		<key>MinCompatibleWatchOS</key>
 		<string>26.2</string>
-		<key>SupportsFauxCard</key>
-		<false/>
+		<key>MinCompatibleWatchOSForStandaloneMode</key>
+		<string>27.3</string>
 		<key>ProvisioningMethod</key>
 		<string>CarrierFlow</string>
+		<key>SupportsFauxCard</key>
+		<false/>
 	</dict>
 	<key>ShowVolteWarningUnsupportedCarrier</key>
 	<false/>
@@ -528,6 +530,8 @@
 	<string>+64222022001</string>
 	<key>PushSettings</key>
 	<dict>
+		<key>SAWatchTopic</key>
+		<string>nz.co.2degreesmobile.es.sa-watch</string>
 		<key>MultiSIMTopic</key>
 		<string>nz.co.2degreesmobile.es.multi-sim.signup.changed</string>
 		<key>UseDevelopmentEnvironment</key>

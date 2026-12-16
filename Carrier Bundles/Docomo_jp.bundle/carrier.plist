@@ -281,6 +281,8 @@
 				<string>1005</string>
 			</array>
 		</dict>
+		<key>RequiresPasscodeForCrossPlatformTransfer</key>
+		<true/>
 	</dict>
 	<key>HomeBundleIdentifier</key>
 	<string>com.apple.Japan</string>

@@ -693,29 +693,6 @@
 			<integer>131072</integer>
 			<key>AllowedProtocolMask</key>
 			<integer>3</integer>
-			<key>NoCellularReconnectCauseCodes</key>
-			<array>
-				<dict>
-					<key>CauseCodes</key>
-					<array>
-						<integer>33</integer>
-					</array>
-					<key>Type</key>
-					<string>3GPP</string>
-					<key>RecoversOnAirplaneMode</key>
-					<true/>
-				</dict>
-				<dict>
-					<key>CauseCodes</key>
-					<array>
-						<integer>2086</integer>
-					</array>
-					<key>Type</key>
-					<string>3GPP</string>
-					<key>RecoversOnAirplaneMode</key>
-					<true/>
-				</dict>
-			</array>
 			<key>AllowedProtocolMaskInRoaming</key>
 			<integer>3</integer>
 			<key>SupportSwitchOver</key>

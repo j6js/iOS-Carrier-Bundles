@@ -757,12 +757,14 @@
 	<false/>
 	<key>QuickSwitch</key>
 	<dict>
+		<key>SupportedInBuddy</key>
+		<true/>
+		<key>OneTimeCodeInWebsheet</key>
+		<true/>
+		<key>SMSForkingMechanism</key>
+		<integer>6</integer>
 		<key>WatchHandling</key>
 		<integer>1</integer>
-		<key>SMSForkingMechanism</key>
-		<integer>2</integer>
-		<key>SupportedInBuddy</key>
-		<false/>
 	</dict>
 	<key>PreferCarrierNameFromMetadata</key>
 	<true/>
