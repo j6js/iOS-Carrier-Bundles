@@ -5,7 +5,7 @@ This repo contains the Carrier Bundles currently bundled with iOS version 27.4 f
 ## Last Extraction Metadata
 
 #### Last Extraction Time
-`2026-12-25 03:46:47 UTC`
+`2026-12-26 03:44:56 UTC`
 
 #### iOS Build Info
 
